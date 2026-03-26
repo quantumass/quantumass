@@ -9,9 +9,26 @@ soufiane.masmoud@gmail.com
 
 ### **TextGenieAI**  
 **04/2025 – Present**  
-🌐 [textgenieai.com](https://textgenieai.com)  
-> A macOS assistive writing app that enhances productivity and creativity by offering smart, contextual tools via a popup bar that appears beside selected text. Designed for writers, students, professionals, and creatives.
+🌐 https://textgenieai.com/  
+> A macOS assistive writing app that enhances productivity and creativity by offering smart, contextual tools via a popup bar that appears beside selected text. Designed for writers, students, professionals, and creatives.  
 
+---
+
+### **DreamFoldAI**  
+**2025 – Present**  
+📱 https://apps.apple.com/ma/app/dreamfold/id6758213199  
+> An AI-powered macOS application that helps users analyze and understand their dreams using Jungian psychology concepts.  
+>  
+> The app allows users to write or record their dreams, automatically transcribes them, and provides symbolic interpretations, emotional insights, and archetype tracking over time. Designed as a private and intuitive dream journal.
+
+---
+
+### **Where is my cash?**  
+**2025 – Present**  
+📱 https://apps.apple.com/us/app/where-is-my-cash/id6749808634  
+> A personal finance iOS application that helps users track their daily expenses and understand their spending habits.  
+>  
+> Built with a focus on simplicity and speed, the app allows quick expense entry, multi-account management, and clear visualization of financial behavior.
 
 ---
 
