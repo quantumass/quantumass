@@ -1,96 +1,104 @@
-# Senior iOS Developer
-📍 Casablanca  
-soufiane.masmoud@gmail.com
-🌐 [soufiane.masmoud.com](https://soufiane.masmoud.com)
+# Soufiane Masmoud
+**Senior iOS Developer**
+
+📍 Casablanca · ✉ masmoud@live.com · 📞 +212651129471 · 🌐 [soufiane.masmoud.com](https://soufiane.masmoud.com)
 
 ---
 
-## Personal Projects
+## Summary
 
-### **TextGenieAI**  
-**04/2025 – Present**  
-🌐 https://textgenieai.com/  
-> A macOS assistive writing app that enhances productivity and creativity by offering smart, contextual tools via a popup bar that appears beside selected text. Designed for writers, students, professionals, and creatives.  
+Senior iOS Developer with 7+ years of experience building high-performance mobile apps. Led the development of Precision Systems from scratch — a robust POS solution running in 58+ stores across Morocco.
 
----
+Worked on IoT apps with Delta Dore, contributing to large-scale team projects and device integrations. Also contributed to Tydom (40K+ downloads in France) and Rademacher (25K+ downloads in Germany), where I optimized performance and successfully doubled app speed.
 
-### **DreamFoldAI**  
-**2025 – Present**  
-📱 https://apps.apple.com/ma/app/dreamfold/id6758213199  
-> An AI-powered macOS application that helps users analyze and understand their dreams using Jungian psychology concepts.  
->  
-> The app allows users to write or record their dreams, automatically transcribes them, and provides symbolic interpretations, emotional insights, and archetype tracking over time. Designed as a private and intuitive dream journal.
-
----
-
-### **Where is my cash?**  
-**2025 – Present**  
-📱 https://apps.apple.com/us/app/where-is-my-cash/id6749808634  
-> A personal finance iOS application that helps users track their daily expenses and understand their spending habits.  
->  
-> Built with a focus on simplicity and speed, the app allows quick expense entry, multi-account management, and clear visualization of financial behavior.
+Focused on clean architecture, scalability, and delivering fast, reliable user experiences from concept to deployment.
 
 ---
 
 ## Experience
 
-### **SII Maroc / Rademacher**  
-**11/2024 – Present**  
-- Hooked up the Matter protocol for smooth communication on all devices.  
-- Added and rolled out features like Newsletter, Configuration Backup, and Heating Mode settings.  
-- Built a fully dynamic app structure, with pages/subpages powered by a shared JSON for Android and iOS.  
-- Led the identification and resolution of crashes and bugs, significantly improving app stability and user experience.
+### SII Maroc / Rademacher — iOS Developer
+**11/2024 – Present**
 
-### **SII Maroc / Deltadore**  
-**iOS Developer** — *06/2023 – Present, Casablanca*  
-- Designed and integrated advanced iOS features using SwiftUI and Combine for IoT apps.  
-- Fully integrated a smart alarm system using VIPER: zone management, access codes, activation control.  
-- Developed P2P communication with CocoaAsyncSocket for direct device object exchange.  
-- Agile/Scrum workflow with Jira: daily standups, sprints, retrospectives.  
-- Improved performance via bug resolution and technical decisions; handled full deployment via Bitbucket.  
-- Fixed memory leaks with Instruments, reducing crashes and lag.  
-- Managed Realm DB migrations and crash resolution.
+- Designed and implemented the **SmartGroup** feature, enabling users to create and configure mixed groups with seamless integration into triggers and scenes workflows.
+- Developed and deployed multiple high-impact features, including a **Newsletter Popup** and **Configuration Backup** system, delivered through a contextually aware, user-friendly interface with intelligent periodic prompts.
+- Architected a fully dynamic, cross-platform application structure leveraging a **shared JSON configuration file** to drive pages and subpages across both Android and iOS platforms.
+- Led the identification and resolution of critical crashes and bugs, significantly improving application stability, retention rates, and overall user experience.
 
-### **Utopie Maroc**  
-**iOS Developer** — *11/2017 – 06/2023, Casablanca*  
-- Designed app architecture and database structure (4-layered architecture).  
-- Created intuitive UIs with UIKit using delegation patterns.  
-- Built robust data models for complex app functionalities.  
-- Integrated third-party devices (Apple Pencil, Apple Watch, ESCPOS printers).  
-- Implemented in-app purchases (RevenueCat), iCloud, and multilingual support.  
-- Managed iTunes Connect accounts and TestFlight for distribution/testing.  
-- Integrated microservices APIs for extended features and performance.  
-- Ensured smooth updates and support for existing apps.  
-- Applied multithreading/concurrency for high performance.  
-- Specialized in retail app features: stock, cash, and product management.  
-- Used GitLab CI/CD for continuous integration and delivery.
+### SII Maroc / Deltadore — iOS Developer
+**06/2023 – Present, Casablanca**
+
+- Integrated **GitHub Copilot** and developed a custom **AI agent** that automatically reviews pull requests and assigns a quality score based on code changes, streamlining the code review process and enforcing consistency standards.
+- Designed and integrated advanced **SwiftUI** and **Combine**-based features for iOS, enhancing performance and user experience in IoT-connected applications.
+- Architected and fully integrated a smart alarm system using the **VIPER** pattern, encompassing zone management, access code configuration, and alarm activation/deactivation controls.
+- Designed and developed a **peer-to-peer (P2P)** communication module using **CocoaAsyncSocket**, enabling seamless direct object exchange between devices.
+- Managed project workflows using **Jira** within an **Agile/Scrum** framework, actively participating in sprint planning, daily stand-ups, and retrospectives to ensure timely delivery.
+- Optimized application performance through systematic bug resolution and informed technical decision-making; oversaw the full deployment lifecycle — from versioning and packaging to release — using **Bitbucket** for version control.
+- Diagnosed and resolved multiple memory leaks using **Instruments**, resulting in a measurable reduction in crashes and improved rendering performance across affected pages.
+- Implemented **Realm** database migrations and resolved associated crashes, ensuring data integrity and application stability across version updates.
+
+### Utopie Maroc — iOS Developer
+**11/2017 – 06/2023, Casablanca**
+
+- Designed the structure for the databases and the architecture of the app using the 4-layered application architecture.
+- Developed intuitive user interfaces and experiences using UIKit with delegation, focusing on intuitive design and seamless navigation.
+- Built extensive data models to support complex application functionalities and data management.
+- Integrated third-party devices: Apple Pencil, Apple Watch, and ESCPOS printers.
+- Integrated essential features such as in-app purchases using RevenueCat, iCloud support, and multilingual capabilities.
+- Managed iTunes Connect accounts and TestFlight for streamlined app distribution and testing.
+- Integrated with microservices web architecture APIs to enhance application functionality and performance.
+- Provided support for new updates and features for existing applications, ensuring compatibility and smooth transitions.
+- Implemented multithreading and concurrency mechanisms to optimize performance and responsiveness.
+- Specialized experience in commerce/retail applications, including intelligent stock management, cash management, and product management functionalities.
+- Continuous integration and continuous delivery using GitLab.
+
+---
+
+## Personal Projects
+
+### TextGenieAI (macOS)
+**04/2025 – Present** · 🌐 [textgenieai.com](https://textgenieai.com/)
+
+- Developed a system-wide **macOS AI assistant** that detects text selections across any app and surfaces an inline popup with 30+ actions — including grammar fixing, tone rewriting, translation across 50+ languages, and smart custom prompts — with under 200ms response time and no context switching required.
+
+### ReceiptaGo – Receipt Scanner & Expense Tracker (iOS, iPadOS)
+**02/2026** · 📱 [App Store](https://apps.apple.com/us/app/receiptago-receipt-scanner/id6762562582)
+
+- Built an AI-powered receipt scanning app using **OCR** and **ML** to extract and structure merchant details, totals, taxes, and line items.
+- Implemented a custom **scan rules engine**, multi-currency support, spending summaries, and **iCloud sync** across devices.
+
+### Dreamfold AI – Dream Journal (iOS, iPadOS)
+📱 [App Store](https://apps.apple.com/us/app/dreamfold-ai-dream-journal/id6758213199)
+
+- Built an AI-powered dream journaling app featuring **voice-to-text** capture, Jungian-style symbol and archetype analysis, and emotion tracking across a searchable private journal.
+- Implemented **sleep tracking**, pattern visualization, long-term insight summaries, and a freemium model with in-app purchases, supporting multiple languages.
 
 ---
 
 ## Skills
 
-- Swift  
-- SwiftUI  
-- UIKit  
-- VIPER  
-- Clean Architecture  
+- Swift
+- SwiftUI / UIKit
+- VIPER
+- Instruments / Performance Optimization
+- Realm / CoreData
 
 ---
 
 ## Education
 
-**L'École Supérieure de Technologie de Casablanca (ESTC)**  
-📍 *09/2014 – 06/2016*  
-> DIPLÔME DUT – Génie informatique  
+**École Supérieure de Technologie de Casablanca (ESTC)**
+*09/2014 – 06/2016*
+Diploma of University Technology (DUT) in Computer Engineering
 
-**L'École Supérieure de Technologie de Casablanca (ESTC)**  
-📍 *09/2016 – 06/2017*  
-> Bachelor DIPLÔME LP – Génie Logiciel et Administration Avancée des Systèmes et Réseaux Informatiques
+**École Supérieure de Technologie de Casablanca (ESTC)**
+*09/2016 – 06/2017*
+Bachelor's Degree (Professional License) – Software Engineering and Advanced Administration of Computer Systems and Networks
 
 ---
 
 ## Languages
 
-- English  
-- French  
+- English
+- French
 - Arabic
