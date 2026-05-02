@@ -15,6 +15,27 @@ Focused on clean architecture, scalability, and delivering fast, reliable user e
 
 ---
 
+## Personal Projects
+
+### TextGenieAI (macOS)
+**04/2025 – Present** · 🌐 [textgenieai.com](https://textgenieai.com/)
+
+- Developed a system-wide **macOS AI assistant** that detects text selections across any app and surfaces an inline popup with 30+ actions — including grammar fixing, tone rewriting, translation across 50+ languages, and smart custom prompts — with under 200ms response time and no context switching required.
+
+### ReceiptaGo – Receipt Scanner & Expense Tracker (iOS, iPadOS)
+**02/2026** · 📱 [App Store](https://apps.apple.com/us/app/receiptago-receipt-scanner/id6762562582)
+
+- Built an AI-powered receipt scanning app using **OCR** and **ML** to extract and structure merchant details, totals, taxes, and line items.
+- Implemented a custom **scan rules engine**, multi-currency support, spending summaries, and **iCloud sync** across devices.
+
+### Dreamfold AI – Dream Journal (iOS, iPadOS)
+**02/2026** 📱 [App Store](https://apps.apple.com/us/app/dreamfold-ai-dream-journal/id6758213199)
+
+- Built an AI-powered dream journaling app featuring **voice-to-text** capture, Jungian-style symbol and archetype analysis, and emotion tracking across a searchable private journal.
+- Implemented **sleep tracking**, pattern visualization, long-term insight summaries, and a freemium model with in-app purchases, supporting multiple languages.
+
+---
+
 ## Experience
 
 ### SII Maroc / Rademacher — iOS Developer
@@ -54,26 +75,6 @@ Focused on clean architecture, scalability, and delivering fast, reliable user e
 
 ---
 
-## Personal Projects
-
-### TextGenieAI (macOS)
-**04/2025 – Present** · 🌐 [textgenieai.com](https://textgenieai.com/)
-
-- Developed a system-wide **macOS AI assistant** that detects text selections across any app and surfaces an inline popup with 30+ actions — including grammar fixing, tone rewriting, translation across 50+ languages, and smart custom prompts — with under 200ms response time and no context switching required.
-
-### ReceiptaGo – Receipt Scanner & Expense Tracker (iOS, iPadOS)
-**02/2026** · 📱 [App Store](https://apps.apple.com/us/app/receiptago-receipt-scanner/id6762562582)
-
-- Built an AI-powered receipt scanning app using **OCR** and **ML** to extract and structure merchant details, totals, taxes, and line items.
-- Implemented a custom **scan rules engine**, multi-currency support, spending summaries, and **iCloud sync** across devices.
-
-### Dreamfold AI – Dream Journal (iOS, iPadOS)
-📱 [App Store](https://apps.apple.com/us/app/dreamfold-ai-dream-journal/id6758213199)
-
-- Built an AI-powered dream journaling app featuring **voice-to-text** capture, Jungian-style symbol and archetype analysis, and emotion tracking across a searchable private journal.
-- Implemented **sleep tracking**, pattern visualization, long-term insight summaries, and a freemium model with in-app purchases, supporting multiple languages.
-
----
 
 ## Skills
 
