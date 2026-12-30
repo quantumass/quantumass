@@ -2,7 +2,7 @@
 
 **Senior iOS Developer** · Swift · SwiftUI · UIKit
 
-📍 Casablanca, Morocco · ✉ [masmoud@live.com](mailto:masmoud@live.com) · 📞 +212 651 129 471 · 🌐 [soufiane.masmoud.com](https://soufiane.masmoud.com) · 🖥 [Portfolio](https://quantumass.github.io/)
+📍 Casablanca, Morocco · ✉ [masmoud@live.com](mailto:masmoud@live.com) · 📞 +212 651 129 471 · 🌐 [Portfolio · soufiane.masmoud.com](https://soufiane.masmoud.com)
 
 ---
 
