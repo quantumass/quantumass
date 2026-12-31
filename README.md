@@ -65,8 +65,21 @@ Senior iOS Developer with **9+ years** in software, specialized in **Swift, Swif
 ## Personal projects
 
 - **TextGenieAI** (04/2025 – Present) — AI writing assistant for macOS and browsers with 30+ text actions. [textgenieai.com](https://textgenieai.com)
+  - 🏆 **Product Hunt milestone:** **#17 Product of the Day** (2025) · **109 upvotes** · **65 followers** — [TextGenieAI on Product Hunt](https://www.producthunt.com/products/textgenieai)
 - **ReceiptaGo** (02/2026) — iPhone/iPad expense tracker that reads receipts with OCR and AI, with iCloud sync. [App Store](https://apps.apple.com/us/app/receiptago-receipt-scanner/id6762562582)
-- **WMC · Spending Tracker** — personal finance app with budgets, recurring transactions and CSV import/export.
+- **WMC · Spending Tracker** — personal finance app with budgets, recurring transactions and CSV import/export. [Live app](https://where-is-my-cash-web.vercel.app) · [source](https://github.com/quantumass/Where-is-my-cash-Web)
+- **Simulator-Manager** — macOS control center for iOS Simulators, built with SwiftUI and `xcrun simctl`. [GitHub](https://github.com/quantumass/Simulator-Manager)
+- **FileOrganizer** — native macOS menu-bar utility that cleans up messy Finder folders with safe moves and Undo. [GitHub](https://github.com/quantumass/FileOrganizer)
+
+### More open source & experiments
+
+- [midjourney-browser](https://github.com/quantumass/midjourney-browser) — Swift/MVVM browser for generated Midjourney images
+- [OtterImg](https://github.com/quantumass/OtterImg) · TypeScript image tooling
+- [GOOtterBackend](https://github.com/quantumass/GOOtterBackend) · JavaScript backend services
+- [PythonOtterScripts](https://github.com/quantumass/PythonOtterScripts) · Python automation scripts
+- [bash-scripts](https://github.com/quantumass/bash-scripts) · shell automation
+- [randomcontents](https://github.com/quantumass/randomcontents) — open website for random content
+- [vue-template](https://github.com/quantumass/vue-template) — Vue starter template
 
 ---
 
